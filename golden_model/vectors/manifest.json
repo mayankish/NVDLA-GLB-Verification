@@ -1,0 +1,1244 @@
+[
+  {
+    "idx": 0,
+    "name": "random",
+    "dir": "000_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 1,
+    "name": "random",
+    "dir": "001_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 2,
+    "name": "random",
+    "dir": "002_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 3,
+    "name": "random",
+    "dir": "003_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 4,
+    "name": "random",
+    "dir": "004_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 5,
+    "name": "random",
+    "dir": "005_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 6,
+    "name": "random",
+    "dir": "006_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 7,
+    "name": "random",
+    "dir": "007_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 8,
+    "name": "random",
+    "dir": "008_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 9,
+    "name": "random",
+    "dir": "009_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 10,
+    "name": "random",
+    "dir": "010_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 11,
+    "name": "random",
+    "dir": "011_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 12,
+    "name": "random",
+    "dir": "012_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 13,
+    "name": "random",
+    "dir": "013_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 14,
+    "name": "random",
+    "dir": "014_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 15,
+    "name": "random",
+    "dir": "015_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 16,
+    "name": "random",
+    "dir": "016_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 17,
+    "name": "random",
+    "dir": "017_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 18,
+    "name": "random",
+    "dir": "018_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 19,
+    "name": "random",
+    "dir": "019_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 20,
+    "name": "random",
+    "dir": "020_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 21,
+    "name": "random",
+    "dir": "021_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 22,
+    "name": "random",
+    "dir": "022_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 23,
+    "name": "random",
+    "dir": "023_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 24,
+    "name": "random",
+    "dir": "024_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 25,
+    "name": "random",
+    "dir": "025_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 26,
+    "name": "random",
+    "dir": "026_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 27,
+    "name": "random",
+    "dir": "027_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 28,
+    "name": "random",
+    "dir": "028_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 29,
+    "name": "random",
+    "dir": "029_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 30,
+    "name": "random",
+    "dir": "030_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 31,
+    "name": "random",
+    "dir": "031_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 32,
+    "name": "random",
+    "dir": "032_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 33,
+    "name": "random",
+    "dir": "033_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 34,
+    "name": "random",
+    "dir": "034_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 35,
+    "name": "random",
+    "dir": "035_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 36,
+    "name": "random",
+    "dir": "036_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 37,
+    "name": "random",
+    "dir": "037_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 38,
+    "name": "random",
+    "dir": "038_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 39,
+    "name": "random",
+    "dir": "039_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 40,
+    "name": "random",
+    "dir": "040_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 41,
+    "name": "random",
+    "dir": "041_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 42,
+    "name": "random",
+    "dir": "042_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 43,
+    "name": "random",
+    "dir": "043_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 44,
+    "name": "random",
+    "dir": "044_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 45,
+    "name": "random",
+    "dir": "045_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 46,
+    "name": "random",
+    "dir": "046_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 47,
+    "name": "random",
+    "dir": "047_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 48,
+    "name": "random",
+    "dir": "048_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 49,
+    "name": "random",
+    "dir": "049_random",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": 127
+  },
+  {
+    "idx": 50,
+    "name": "corner_all_zero_input",
+    "dir": "050_corner_all_zero_input",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": 0,
+    "output_max": 0
+  },
+  {
+    "idx": 51,
+    "name": "corner_max_magnitude_weights",
+    "dir": "051_corner_max_magnitude_weights",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": -128,
+    "output_max": -128
+  },
+  {
+    "idx": 52,
+    "name": "corner_saturating_activation",
+    "dir": "052_corner_saturating_activation",
+    "input_shape": [
+      4,
+      8,
+      8
+    ],
+    "weight_shape": [
+      4,
+      4,
+      3,
+      3
+    ],
+    "output_shape": [
+      4,
+      6,
+      6
+    ],
+    "output_min": 127,
+    "output_max": 127
+  },
+  {
+    "idx": 53,
+    "name": "corner_minimum_size_layer",
+    "dir": "053_corner_minimum_size_layer",
+    "input_shape": [
+      1,
+      1,
+      1
+    ],
+    "weight_shape": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "output_shape": [
+      1,
+      1,
+      1
+    ],
+    "output_min": 127,
+    "output_max": 127
+  }
+]

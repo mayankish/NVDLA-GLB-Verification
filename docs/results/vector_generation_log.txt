@@ -1,0 +1,6 @@
+generated 54 vectors (50 random + 4 corner cases)
+vectors written under: /sessions/vibrant-eager-brown/mnt/Tesla/SoC Verification/NVDLA SoC verification/golden_model/vectors
+  corner case: corner_all_zero_input  in=[4, 8, 8] w=[4, 4, 3, 3] out=[4, 6, 6] range=[0,0]
+  corner case: corner_max_magnitude_weights  in=[4, 8, 8] w=[4, 4, 3, 3] out=[4, 6, 6] range=[-128,-128]
+  corner case: corner_saturating_activation  in=[4, 8, 8] w=[4, 4, 3, 3] out=[4, 6, 6] range=[127,127]
+  corner case: corner_minimum_size_layer  in=[1, 1, 1] w=[1, 1, 1, 1] out=[1, 1, 1] range=[127,127]

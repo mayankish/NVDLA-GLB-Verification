@@ -1,0 +1,63 @@
+rm -f results.xml
+"make" -f Makefile results.xml
+make[1]: Entering directory '/tmp/scratch/nvdla_sim_work/sim'
+mkdir -p sim_build
+/tmp/toolchain/wrap/iverilog -o sim_build/sim.vvp -s NV_NVDLA_glb -g2012 -g2012 -DPRAND_OFF -f sim_build/cmds.f  ../platform/rtl_generated/NV_NVDLA_GLB_CSB_reg.v ../platform/rtl_generated/NV_NVDLA_GLB_csb.v ../platform/rtl_generated/NV_NVDLA_GLB_fc.v ../platform/rtl_generated/NV_NVDLA_GLB_ic.v ../platform/rtl_generated/NV_NVDLA_sync3d_c.v ../platform/rtl_generated/NV_BLKBOX_SRC0.v ../platform/rtl_generated/MUX2HDD2.v ../platform/rtl_generated/sync3d_c_ppp.v ../platform/rtl_generated/p_SSYNC3DO_C_PPP.v ../platform/rtl_generated/NV_NVDLA_glb.v
+../platform/rtl_generated/NV_NVDLA_sync3d_c.v:85: warning: Scope of sync_0.first_stage_of_sync.mode not found.
+/tmp/toolcheck/lib/python3.10/site-packages/cocotb_tools/makefiles/simulators/Makefile.icarus:66: Using MODULE is deprecated, please use COCOTB_TEST_MODULES instead.
+rm -f results.xml
+COCOTB_TEST_MODULES=tb_nvdla_glb COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=NV_NVDLA_glb TOPLEVEL_LANG=verilog \
+         /tmp/toolchain/wrap/vvp -M /tmp/toolcheck/lib/python3.10/site-packages/cocotb/libs -m libcocotbvpi_icarus   sim_build/sim.vvp   
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.10.14 interpreter at /tmp/toolcheck/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 10.3 (stable)
+     0.00ns WARNING  gpi                                vpi_iterate returned NULL for type vpiInstance for object NULL
+     0.00ns INFO     cocotb                             Seeding Python random module with 1785719499
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from /tmp/toolcheck/lib/python3.10/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_hw_version_readonly (1/7)
+                                                            Real NVDLA hardware version constant reads back correctly, and a
+   100.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] hw_version readback = 0x00303031
+   160.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] write to read-only HW_VERSION was correctly a no-op
+   160.00ns INFO     cocotb.regression                  tb_nvdla_glb.test_hw_version_readonly passed
+   160.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_core_intr_requires_falcon_domain_settle (2/7)
+                                                            Documents the real CDC finding described in this file's module
+   300.00ns INFO     cocotb.NV_NVDLA_glb                [FINDING] core_intr = 0 immediately after 2 core_clk edges (before the falcon-domain synchronizer has had time to propagate) -- real engine integrations waiting on this interrupt from the falcon side must account for this, it is not same-cycle-visible from the core-clock side.
+   365.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] core_intr correctly settles to 1 once given falcon-domain synchronizer time
+   390.00ns INFO     cocotb.regression                  tb_nvdla_glb.test_core_intr_requires_falcon_domain_settle passed
+   390.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_mask_polarity_active_low (3/7)
+                                                            MASK bits are active-LOW (verified from NV_NVDLA_GLB_ic.v:
+   600.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] unmasked (mask=0) real engine done pulse reaches core_intr + STATUS
+   720.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] write-1-to-clear STATUS deasserts core_intr
+   850.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] masked (mask=1) done pulse updates STATUS but does NOT assert core_intr
+   880.00ns INFO     cocotb.regression                  tb_nvdla_glb.test_mask_polarity_active_low passed
+   880.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_status_latches_until_cleared (4/7)
+                                                            A 1-cycle done pulse must produce a STATUS bit that HOLDS at 1 (a
+  1200.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] STATUS bit latches (holds) across 5 cycles with no clear issued
+  1230.00ns INFO     cocotb.regression                  tb_nvdla_glb.test_status_latches_until_cleared passed
+  1230.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_set_register_debug_trigger (5/7)
+                                                            NVDLA_GLB_S_INTR_SET_0 is a real hardware debug/self-test register:
+  1490.00ns INFO     cocotb.NV_NVDLA_glb                [PASS] SET-register debug trigger sets STATUS + asserts core_intr with no real engine
+  1520.00ns INFO     cocotb.regression                  tb_nvdla_glb.test_set_register_debug_trigger passed
+  1520.00ns INFO     cocotb.regression                  running tb_nvdla_glb.test_status_bits_are_independent (6/7)
+                                                            Clearing one engine's STATUS bit must not disturb another engine's
+  1770.01ns INFO     cocotb.NV_NVDLA_glb                [PASS] clearing one engine's STATUS bit leaves other engines' bits untouched
+  1800.01ns INFO     cocotb.regression                  tb_nvdla_glb.test_status_bits_are_independent passed
+  1800.01ns INFO     cocotb.regression                  running tb_nvdla_glb.test_concurrent_set_and_clear_assertion_unreachable (7/7)
+                                                            FINDING (not a bug): NV_NVDLA_GLB_ic.v contains a real design-intent
+  1980.01ns INFO     cocotb.NV_NVDLA_glb                [FINDING] back-to-back SET/STATUS writes on consecutive cycles both completed with no assertion fired, consistent with the two triggers being decoded from the same single-request port and therefore provably unable to overlap in the same cycle. True same-cycle concurrency (what the RTL's own nv_assert_never guards) would require a second, independent CSB master port into this decode, which this DUT integration does not have -- see KNOWN_ISSUES.md.
+  1980.01ns INFO     cocotb.regression                  tb_nvdla_glb.test_concurrent_set_and_clear_assertion_unreachable passed
+  1980.01ns INFO     cocotb.regression                  **************************************************************************************************************************
+                                                        ** TEST                                                              STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************************************************
+                                                        ** tb_nvdla_glb.test_hw_version_readonly                              PASS         160.00           0.00      42660.27  **
+                                                        ** tb_nvdla_glb.test_core_intr_requires_falcon_domain_settle          PASS         230.00           0.00      59002.44  **
+                                                        ** tb_nvdla_glb.test_mask_polarity_active_low                         PASS         490.00           0.01      51174.25  **
+                                                        ** tb_nvdla_glb.test_status_latches_until_cleared                     PASS         350.00           0.01      53763.28  **
+                                                        ** tb_nvdla_glb.test_set_register_debug_trigger                       PASS         290.00           0.01      52598.84  **
+                                                        ** tb_nvdla_glb.test_status_bits_are_independent                      PASS         280.00           0.01      48953.94  **
+                                                        ** tb_nvdla_glb.test_concurrent_set_and_clear_assertion_unreachable   PASS         180.00           0.00      58200.33  **
+                                                        **************************************************************************************************************************
+                                                        ** TESTS=7 PASS=7 FAIL=0 SKIP=0                                                   1980.01           0.05      41945.07  **
+                                                        **************************************************************************************************************************
+make[1]: Leaving directory '/tmp/scratch/nvdla_sim_work/sim'

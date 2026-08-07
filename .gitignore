@@ -1,0 +1,6 @@
+sim/sim_build/
+sim/results.xml
+sim/__pycache__/
+golden_model/__pycache__/
+driver/__pycache__/
+*.pyc

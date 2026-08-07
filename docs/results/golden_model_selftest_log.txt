@@ -1,0 +1,24 @@
+=== conv_reference.py hand-computed self-test ===
+input:
+ [[1 1 1]
+ [1 1 1]
+ [1 1 1]]
+weight:
+ [[2 2]
+ [2 2]]
+bias: [1] scale: [1] shift: [0]
+result:
+ [[9 9]
+ [9 9]]
+expected:
+ [[9 9]
+ [9 9]]
+PASS
+
+result2: [75] expected2: [75]
+PASS
+
+result3 (saturation): [127] expected: [127]
+PASS
+
+ALL SELF-TESTS PASSED
